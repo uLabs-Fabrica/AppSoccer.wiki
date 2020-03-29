@@ -8,4 +8,3 @@
 
 **Local do recurso do Google Cloud Platform (GCP)** : southamerica-east1
 
-**Chave de API da Web** : AIzaSyBqeAEEqv1MUHrXqVkdzJS5nBYoNw8w_1w
