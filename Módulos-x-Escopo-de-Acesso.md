@@ -205,6 +205,8 @@
 
 - admClube: r+w+d
 
+---
+
 ## Financeiro Plataforma
 
 **Dashboard**
