@@ -1,4 +1,4 @@
-#Dashboard Jogador
+# Dashboard Jogador
 
 ## Totalizadores
 - **Qtd treinos** 
