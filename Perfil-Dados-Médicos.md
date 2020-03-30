@@ -36,4 +36,4 @@ Fornecer manutenção nos registros referentes ao dados médicos do atleta. Comp
 - **Peso** - Peso aferido na avaliação médica  _obrigatório_
 - **Altura** - Altura aferida na avaliação médica  _obrigatório_
 - **Observação** - Observações da avaliação médica  _obrigatório_ 
-- **Documento (updload)** - Imagem resultado da avaliação médica  _obrigatório_
+- **Documento (upload)** - Imagem resultado da avaliação médica  _obrigatório_
