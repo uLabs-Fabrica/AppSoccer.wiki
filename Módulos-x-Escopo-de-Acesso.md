@@ -28,7 +28,7 @@
 **Financeiro**
 
     Dashboard
-    Dispesas
+    Despesas
     Receitas
     Contratos
     Faturamento 
