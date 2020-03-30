@@ -1,3 +1,56 @@
+# Módulos
+
+**Perfil**
+
+    Dados pessoais 
+    Dados esportivos
+    Dados médicos
+    Dados do clube
+
+**Treinamentos**
+
+    Frequência 
+    Programação 
+
+**Competições** 
+
+    Organizadores 
+    Equipes
+    Campeonatos
+    Jogos
+    Insumos 
+
+**Desempenho**
+
+    Competições
+    Prontuário
+
+**Financeiro**
+
+    Dashboard
+    Dispesas
+    Receitas
+    Contratos
+    Faturamento 
+    Receita
+
+**Contratos**
+
+    Documentos
+
+**Membros**
+
+    Usuários
+
+**Modelos**
+
+    Templates
+
+---
+
+# Escopos de acesso
+
+
 ## Perfil
 
 **Dados pessoais** 
