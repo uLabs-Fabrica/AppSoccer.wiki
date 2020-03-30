@@ -9,7 +9,7 @@ Fornecer manutenção nos registros referentes ao dados médicos do atleta. Comp
 ## Listagem
 
 **Filtros**
-- **Clube** - Texto
+- **Tipo de exame** - Tipo da avaliação médica
 - **Período** - Intervalo de data
 
 **Colunas**
