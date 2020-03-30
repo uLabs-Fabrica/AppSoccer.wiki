@@ -9,23 +9,23 @@ Fornecer manutenção nos registros referentes ao dados esportivos do atleta ou 
 ## Listagem
 
 **Filtros**
-- Clube
-- Período
+- **Clube**
+- **Período**
 
 **Colunas**
-- Clube
-- Estado
-- Cidade
-- Pais
-- Inicio
-- Fim
+- **Clube**
+- **Estado**
+- **Cidade**
+- **Pais**
+- **Inicio**
+- **Fim**
 
 ## Formulário
 **Campos**
-- Clube - _obrigatório_
-- Estado - _obrigatório_
-- Cidade - _obrigatório_
-- Pais - _obrigatório_
-- Inicio - _obrigatório_
-- Fim - _obrigatório_
-- Conquistas - _obrigatório_
+- **Clube** - _obrigatório_
+- **Estado** - _obrigatório_
+- **Cidade** - _obrigatório_
+- **Pais** - _obrigatório_
+- **Inicio** - _obrigatório_
+- **Fim** - _obrigatório_
+- **Conquistas** - _obrigatório_
