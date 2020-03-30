@@ -1,10 +1,10 @@
 #Dashboard Jogador
 
 ## Totalizadores
-- **Treinos** (participou)
+- **Qtd treinos** 
 - **Qtd de jogos**
-- **Qtd Cartões amarelo**
-- **Qtd Cartões vermelhos**
+- **Qtd cartões amarelo**
+- **Qtd cartões vermelhos**
 
 ## Gráfico
 - **Totalizadores de cima**
