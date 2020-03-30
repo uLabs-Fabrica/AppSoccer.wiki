@@ -1,1 +1,32 @@
 # Desempenho Competições
+
+- Escolhe competição
+- Escolhe jogo
+    Formulário
+        - adversario-gols 
+        - equipe-gols
+        - com chuva?
+        - duração do jogo
+        - observações 
+- Escolhe o atleta
+  - Formulario de desempenho do atleta
+        - tempo-em-jogo
+        - finalizações-corretas
+        - finalizações-erradas
+        - finalizações-com-gol  
+        - passe-errado
+        - passe-correto
+        - penalty-sofrido
+        - penalty-sofrido-com-gol
+        - penalty-comedito
+        - escanteio-cobrado
+        - escanteio-cobrado-com-gol
+        - assistencia
+        - jogada-individual
+        - jogada-individual-com-gol
+        - faltas-cometidas
+        - faltas-sofridas
+        - gols
+        - impedimentos
+        - cartões vermelhos
+        - cartoes amarelos
