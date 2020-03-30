@@ -1,1 +1,22 @@
 # Competições Campeonatos
+
+- Listagem
+- Formulario
+    - Qual organizador
+    - Nome da competição
+    - Categoria
+    - Inicio
+    - Fim
+    - Logo (upload)
+    - nessecidades
+        - estadio (checkbox)
+        - ambulancia (checkbox)
+        - policiamento (checkbox)
+        - gandula (checkbox)
+        - maqueiro (checkbox)
+        - medico (checkbox)
+        - campo reduzido (checkbox)
+    - modalidade (copa / campeonado)
+    - observações
+    - equipes (+ add equipe)
+- Detalhe
