@@ -32,7 +32,6 @@
     Receitas
     Contratos
     Faturamento 
-    Receita
 
 **Contratos**
 
