@@ -85,7 +85,7 @@
 
 ## Treinamentos
    
-*Frequência** 
+**Frequência** 
 
 - jogador: r,
 
