@@ -1,1 +1,22 @@
 # Competições Jogos
+
+- Listagem (calendario)
+- Formulario
+    - Data
+    - Horário de apresentação
+    - Início
+    - Fim
+    - Qual competição
+    - Local
+    - Tipo transporte (onibus, micro, cada um por sí, ....)
+    - Nome transportadora
+    - Adversario (equipes da competição)
+    - Mandante (equipes da competição)
+    - Fase 
+    - Rodada
+    - Observações
+    - Jogadores (adiconar atletas a lista de jogadores)
+    - Comissão técnica (adiconar integrantes a lista de jogadores)
+    - Diretoria (adiconar integrantes a lista de jogadores)
+    - Insumos (adicionar material e quantidade)
+- Detalhes
