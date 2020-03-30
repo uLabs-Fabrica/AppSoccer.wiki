@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Fornecer manutenção nos registros referentes ao dados esportivos do atleta ou membro da comissão técnica. Composta por listagem filtrada e paginada, formulário para inclusão ou edição, tela de detalhes e ação para solicitar exclusão.
+Fornecer manutenção nos registros referentes ao dados esportivos do atleta ou membro da comissão técnica. Composta por listagem filtrada e paginada, formulário para inclusão ou edição, tela de detalhes e ação para solicitar exclusão. Sempre referente ao escopo do usuário logado (proprietário da informação). 
 
 ---
 
