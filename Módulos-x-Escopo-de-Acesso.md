@@ -251,3 +251,45 @@
 **Templates**
 
 - admPlataforma: r+w+d
+
+---
+
+# 
+
+Profile
+-Personal
+-Sports
+-Medical
+-Club
+
+Trainings
+-Frequency
+-Programming
+-Competitions
+
+Organizers
+-Teams
+-Championships
+-Games
+-Inputs
+
+Performance
+-Competitions
+-Medical
+
+Financial
+-Dashboard
+-Expenses
+-Recipes
+-Contracts
+-Revenues
+
+Contracts
+Documents
+
+Members
+- Users
+-
+
+Utils
+-Templates
